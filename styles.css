@@ -218,7 +218,7 @@ body[data-theme="magenta"]{--ctrl:var(--cream)}
 .opening-banner-art{position:relative;margin:0;justify-self:center;width:min(100%,360px);padding:.55rem;background:rgba(255,254,247,.12);
   box-shadow:0 28px 70px -34px rgba(0,0,0,.9);transform:rotate(-1.2deg)}
 .opening-banner-art::before{content:"";position:absolute;inset:.2rem;border:1px solid rgba(255,218,187,.35);pointer-events:none;z-index:1}
-.opening-banner-art img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center;box-shadow:0 12px 32px -18px rgba(0,0,0,.9)}
+.opening-banner-art img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;object-position:center;box-shadow:0 12px 32px -18px rgba(0,0,0,.9)}
 .opening-banner-copy{max-width:680px}
 .opening-banner .eyebrow{display:inline-block;color:var(--pink);margin-bottom:1.4rem}
 .opening-banner h2{font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:.88;letter-spacing:.015em;

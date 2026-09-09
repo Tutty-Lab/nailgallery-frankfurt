@@ -16,6 +16,11 @@ Static website cho Nail Gallery Frankfurt — HTML/CSS/JS thuần, không build 
 
 ## Deploy
 
+Nach CSS-Aenderungen zuerst `pwsh -File ./prepare-css.ps1` ausfuehren. Das Skript
+erstellt `styles.<sha256>.css` und aktualisiert alle HTML-Verweise. Die neue CSS-Datei
+vor den HTML-Dateien hochladen und ueber HTTPS pruefen; alte CSS-Dateien bleiben
+fuer bereits geoeffnete Seiten erhalten. Query-Versionen allein umgehen den CDN-Cache nicht zuverlaessig.
+
 Hosting hiện tại là Hostinger shared hosting, upload qua FTP vào `public_html`.
 Không upload `Dockerfile`, `nginx.conf`, `.dockerignore`, `.gcloudignore` — shared hosting không dùng tới.
 
