@@ -206,6 +206,50 @@ body[data-theme="magenta"]{--ctrl:var(--cream)}
 @media(max-width:600px){.car-arrow svg{width:22px;height:22px}
   .car-arrow.prev{left:.2rem}.car-arrow.next{right:.2rem}}
 
+/* ---------------- SOFT OPENING ---------------- */
+.opening-banner{position:relative;overflow:hidden;background:
+  radial-gradient(70% 100% at 12% 50%,rgba(138,4,103,.24),transparent 68%),
+  linear-gradient(135deg,#171213 0%,#24151d 52%,#090909 100%);
+  color:var(--cream);padding:clamp(4.5rem,9vw,8rem) clamp(1.3rem,5vw,3.4rem)}
+.opening-banner::after{content:"";position:absolute;width:min(42vw,560px);height:min(42vw,560px);right:-15%;top:-30%;
+  border:1px solid rgba(255,172,234,.16);border-radius:50%;box-shadow:0 0 0 34px rgba(255,172,234,.035),0 0 0 68px rgba(255,172,234,.025);pointer-events:none}
+.opening-banner-inner{position:relative;z-index:1;max-width:1180px;margin:0 auto;display:grid;
+  grid-template-columns:minmax(220px,360px) minmax(0,1fr);align-items:center;gap:clamp(2.5rem,7vw,7.5rem)}
+.opening-banner-art{position:relative;margin:0;justify-self:center;width:min(100%,360px);padding:.55rem;background:rgba(255,254,247,.12);
+  box-shadow:0 28px 70px -34px rgba(0,0,0,.9);transform:rotate(-1.2deg)}
+.opening-banner-art::before{content:"";position:absolute;inset:.2rem;border:1px solid rgba(255,218,187,.35);pointer-events:none;z-index:1}
+.opening-banner-art img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center;box-shadow:0 12px 32px -18px rgba(0,0,0,.9)}
+.opening-banner-copy{max-width:680px}
+.opening-banner .eyebrow{display:inline-block;color:var(--pink);margin-bottom:1.4rem}
+.opening-banner h2{font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:.88;letter-spacing:.015em;
+  font-size:clamp(3.2rem,8vw,7.8rem);color:var(--cream)}
+.opening-banner h2 span{color:#f0bd9e}
+.opening-banner-lead{max-width:52ch;margin-top:1.8rem;font-size:clamp(1rem,1.45vw,1.22rem);line-height:1.65;color:rgba(255,254,247,.76)}
+.opening-banner-lead strong{color:var(--cream);font-weight:600}
+.opening-banner-meta{display:flex;flex-wrap:wrap;gap:.65rem 2rem;margin-top:1.7rem;font-family:var(--font-sans);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,254,247,.62)}
+.opening-banner-meta span{display:flex;flex-direction:column;gap:.2rem}
+.opening-banner-meta b{font-size:.62rem;letter-spacing:.24em;color:var(--pink);font-weight:600}
+.opening-banner .cta-row{align-items:center;margin-top:2.3rem}
+.opening-banner .btn--primary{background:#d28c78;color:#190f10}
+.opening-banner .btn--primary:hover{background:#e3a18c}
+.opening-phone{font-family:var(--font-sans);font-size:.82rem;letter-spacing:.08em;color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(255,254,247,.5);padding-bottom:.18rem;transition:color .3s,border-color .3s}
+.opening-phone:hover{color:#f0bd9e;border-color:#f0bd9e}
+@media(max-width:720px){
+  .opening-banner{padding-top:4.2rem;padding-bottom:4.8rem}
+  .opening-banner-inner{grid-template-columns:1fr;gap:2.8rem}
+  .opening-banner-art{width:min(72vw,300px)}
+  .opening-banner-copy{text-align:center;margin:0 auto}
+  .opening-banner .eyebrow{margin-bottom:1.1rem}
+  .opening-banner-lead{margin-left:auto;margin-right:auto}
+  .opening-banner-meta{justify-content:center;gap:1rem 1.4rem}
+  .opening-banner .cta-row{justify-content:center;flex-wrap:wrap}
+}
+@media(max-width:420px){
+  .opening-banner-art{width:min(78vw,280px)}
+  .opening-banner h2{font-size:clamp(3rem,16vw,4.2rem)}
+  .opening-banner .btn{width:100%;justify-content:center}
+}
+
 /* ---------------- ABOUT (Über uns) ---------------- */
 .about{background:var(--cream);color:var(--black);
   padding:clamp(5rem,12vw,10rem) clamp(1.3rem,5vw,3.4rem)}
