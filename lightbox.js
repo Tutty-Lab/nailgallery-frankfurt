@@ -2,14 +2,17 @@
 (function () {
   if (window.matchMedia && window.matchMedia('(hover:none)') && false) { /* noop */ }
 
+  var T = (document.documentElement.lang || '').indexOf('en') === 0
+    ? { close: 'Close', prev: 'Previous image', next: 'Next image' }
+    : { close: 'Schließen', prev: 'Vorheriges Bild', next: 'Nächstes Bild' };
   var lb = document.createElement('div');
   lb.className = 'lightbox';
   lb.setAttribute('role', 'dialog');
   lb.setAttribute('aria-modal', 'true');
   lb.innerHTML =
-    '<button class="lb-close" type="button" aria-label="Schließen">×</button>' +
-    '<button class="lb-nav lb-prev" type="button" aria-label="Vorheriges Bild">‹</button>' +
-    '<button class="lb-nav lb-next" type="button" aria-label="Nächstes Bild">›</button>' +
+    '<button class="lb-close" type="button" aria-label="'+T.close+'">×</button>' +
+    '<button class="lb-nav lb-prev" type="button" aria-label="'+T.prev+'">‹</button>' +
+    '<button class="lb-nav lb-next" type="button" aria-label="'+T.next+'">›</button>' +
     '<figure class="lb-stage"><img class="lb-img" alt=""></figure>';
   document.body.appendChild(lb);
 
