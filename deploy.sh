@@ -21,7 +21,7 @@ remote_sizes=$(mktemp)
 } > "$remote_sizes"
 
 # Never publish repo internals, local tooling or the deploy scripts themselves.
-files=$(find . \( -path ./.git -o -path ./.claude -o -path ./node_modules \) -prune -o -type f \
+files=$(find . \( -path ./.git -o -path ./.claude -o -path ./tools -o -path ./node_modules \) -prune -o -type f \
   ! -name Dockerfile ! -name nginx.conf ! -name .dockerignore ! -name .gcloudignore \
   ! -name deploy.sh ! -name 'prepare-css.ps1' ! -name '.git*' ! -name .DS_Store ! -name '*.md' \
   -print | sed 's|^\./||' | sort)
