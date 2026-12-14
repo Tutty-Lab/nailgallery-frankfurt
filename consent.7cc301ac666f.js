@@ -73,11 +73,11 @@
       '<div class="ngc-inner">' +
       (en
         ? '<p class="ngc-text">We use cookies that are necessary to run this website and &ndash; only with your ' +
-          'consent &ndash; Google Analytics and Google Ads conversion tracking to improve our offer ' +
+          'consent &ndash; Google Analytics, Google Ads conversion tracking and the Google Maps map to improve our offer ' +
           'and measure our advertising. More in our ' +
           '<a href="' + base + 'datenschutz.html">privacy policy</a> (German).</p>'
         : '<p class="ngc-text">Wir verwenden notwendige Cookies f&uuml;r den Betrieb der Website und &ndash; nur mit deiner ' +
-          'Einwilligung &ndash; Google Analytics und Google Ads Conversion-Tracking, um unser Angebot zu verbessern ' +
+          'Einwilligung &ndash; Google Analytics, Google Ads Conversion-Tracking und die Google-Maps-Karte, um unser Angebot zu verbessern ' +
           'und den Erfolg unserer Werbung zu messen. Mehr dazu in der ' +
           '<a href="' + base + 'datenschutz.html">Datenschutzerkl&auml;rung</a>.</p>') +
       '<div class="ngc-actions">' +
@@ -95,7 +95,11 @@
   function openBanner() { if (!bannerEl) bannerEl = buildBanner(); else { bannerEl.classList.add("show"); } }
   function closeBanner() { if (bannerEl) bannerEl.classList.remove("show"); }
 
-  function accept() { setChoice("accepted"); loadGA(); closeBanner(); }
+  function accept() {
+    setChoice("accepted"); loadGA(); closeBanner();
+    // Seiten mit Google-Karte laden sie jetzt ohne weiteren Klick.
+    try { document.dispatchEvent(new Event("ng:consent-accepted")); } catch (e) {}
+  }
   function decline() {
     setChoice("rejected");
     // Widerruf: bereits erteilte Einwilligung sofort zuruecknehmen (Google Consent Mode).

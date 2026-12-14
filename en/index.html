@@ -30,13 +30,13 @@
 <link rel="preload" as="image" href="../assets/hero-salon-mobile.webp" media="(max-width: 700px) and (max-resolution: 1.49dppx)" fetchpriority="high">
 <link rel="preload" as="image" href="../assets/hero-salon-mobile-2x.webp" media="(max-width: 700px) and (min-resolution: 1.5dppx)" fetchpriority="high">
 <link rel="preload" as="image" href="../assets/hero-salon.webp" media="(min-width: 701px)" fetchpriority="high">
-<link rel="stylesheet" href="../styles.4a15a0f190e6.css">
+<link rel="stylesheet" href="../styles.bf97219b6d82.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NailSalon", "@id": "https://nailgalleryfrankfurt.de/#studio", "name": "Nail Gallery", "description": "Nagelstudio im Herzen Frankfurts an der Konstablerwache - Nageldesign, Maniküre und Pediküre Spa mit höchsten Hygiene-Standards.", "image": ["https://nailgalleryfrankfurt.de/assets/hero-salon.jpg", "https://nailgalleryfrankfurt.de/assets/galerie/hero-bordeaux.webp"], "url": "https://nailgalleryfrankfurt.de/", "email": "nailgallery.ffm@gmail.com", "telephone": "+491791173035", "priceRange": "€€", "currenciesAccepted": "EUR", "address": {"@type": "PostalAddress", "streetAddress": "Vilbeler Str. 27", "postalCode": "60313", "addressLocality": "Frankfurt am Main", "addressRegion": "Hessen", "addressCountry": "DE"}, "geo": {"@type": "GeoCoordinates", "latitude": 50.1147, "longitude": 8.6912}, "areaServed": "Frankfurt am Main", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "19:00"}], "sameAs": ["https://www.instagram.com/nailgallery.ffm/"], "hasMap": "https://www.google.com/maps/search/?api=1&query=Nail+Gallery+Vilbeler+Str.+27+60313+Frankfurt", "potentialAction": {"@type": "ReserveAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://booking.timmo.com.vn/book/S-20/", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]}, "result": {"@type": "Reservation", "name": "Termin bei Nail Gallery"}}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services & Prices", "url": "https://nailgalleryfrankfurt.de/leistungen.html", "itemListElement": [{"@type": "Offer", "price": "40", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "New gel set", "description": "Neue Gelnägel, Natur; Farbe/French +8 €, Babyboomer +10 €"}}, {"@type": "Offer", "price": "35", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Gel refill", "description": "Auffüllen, Natur; Farbe/French +8 €, Babyboomer +10 €"}}, {"@type": "Offer", "price": "18", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Basic manicure", "description": "Maniküre; CND Shellac +20 €"}}, {"@type": "Offer", "price": "33", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Basic pedicure", "description": "Pediküre; CND Shellac +15 €, Gel +20 €"}}]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to book an appointment or can I just drop by?", "acceptedAnswer": {"@type": "Answer", "text": "It's best to book ahead so your preferred time is guaranteed. Walk-ins are welcome too whenever a seat is free."}}, {"@type": "Question", "name": "How long does an appointment take?", "acceptedAnswer": {"@type": "Answer", "text": "Depending on the design, between 45 and 120 minutes. We take the time your nails need and never rush."}}, {"@type": "Question", "name": "How do you handle hygiene?", "acceptedAnswer": {"@type": "Answer", "text": "Very carefully. We work with sterilised tools, single-use files and clear procedures to German standards. Your safety comes first."}}, {"@type": "Question", "name": "How much does a set cost?", "acceptedAnswer": {"@type": "Answer", "text": "You'll find all prices under Services. The exact price depends on length and design. Just ask – we'll give you honest advice."}}, {"@type": "Question", "name": "Do you also offer pedicures and foot care?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. From a classic pedicure to a relaxing herbal spa ritual, we've got it all."}}, {"@type": "Question", "name": "Can I bring my own design ideas?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Bring pictures or inspiration and we'll create it together. Or get inspired right here in the studio."}}, {"@type": "Question", "name": "How can I reach you?", "acceptedAnswer": {"@type": "Answer", "text": "The fastest way is WhatsApp or Instagram. You'll find all contact details in the footer below."}}]}</script>
 <style>
   /* Loading screen (Intro) */
   #ng-loader{position:fixed;inset:0;z-index:9999;background:#0d0d0d;display:flex;align-items:center;justify-content:center;
-    opacity:1;transition:opacity .8s ease,visibility .8s ease}
+    opacity:1;transition:opacity .5s ease,visibility .5s ease}
   #ng-loader.hide{opacity:0;visibility:hidden}
   #ng-loader .ngl-photo{position:absolute;inset:0;width:100%;height:100%;display:block;
     object-fit:cover;object-position:50% 30%;
@@ -129,7 +129,9 @@ document.addEventListener('click', function (e) {
 .ks-head-links a:hover,.ks-link:hover{color:var(--accent)}
 
 /* Die Ausstellung: Bilder randlos, Kante an Kante */
-.nails--wall{padding:clamp(4.5rem,9vw,7rem) 0 0}
+.nails--wall{padding:clamp(4.5rem,9vw,7rem) 0 0;background:var(--black);color:var(--cream)}
+.nails--wall .ks-head h2,.nails--wall .ks-head-links a{color:var(--cream)}
+.nails--wall .ks-head-links a:hover{color:rgba(255,255,255,.65)}
 .nails--wall .nails-grid{gap:3px}
 .wband-list{display:flex;flex-direction:column;margin-top:clamp(2.5rem,5vw,4rem)}
 .wband{position:relative;display:block;height:clamp(320px,48vh,460px);overflow:hidden;color:#fff;text-decoration:none;background:#000}
@@ -333,6 +335,9 @@ document.addEventListener('click', function (e) {
 }
 @media(prefers-reduced-motion:reduce){.svc-tab img,.svc-panel.is-in{transition:none;animation:none}}
 </style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body data-theme="dark">
 
@@ -350,11 +355,11 @@ document.addEventListener('click', function (e) {
   var l=document.getElementById('ng-loader'); if(!l) return;
   try{ if(sessionStorage.getItem('ng_seen')){ l.parentNode.removeChild(l); return; } }catch(e){}
   var root=document.documentElement; root.style.overflow='hidden';
-  var start=Date.now(), MIN=1500, MAXWAIT=4500, done=false;
+  var start=Date.now(), MIN=900, MAXWAIT=3000, done=false;
   function hide(){ if(done) return; done=true;
     try{ sessionStorage.setItem('ng_seen','1'); }catch(e){}
     l.classList.add('hide'); root.style.overflow='';
-    setTimeout(function(){ if(l && l.parentNode) l.parentNode.removeChild(l); }, 850);
+    setTimeout(function(){ if(l && l.parentNode) l.parentNode.removeChild(l); }, 550);
   }
   function ready(){ setTimeout(hide, Math.max(0, MIN-(Date.now()-start))); }
   if(document.readyState==='complete') ready(); else window.addEventListener('load', ready);
@@ -986,18 +991,24 @@ document.addEventListener('click', function (e) {
   })();
 </script>
 <script src="../lightbox.js?v=2"></script>
-<script src="../consent.227b0fad0ea2.js"></script>
+<script src="../consent.7cc301ac666f.js"></script>
 <div class="booking-dock" aria-hidden="true"><a href="https://booking.timmo.com.vn/book/S-20/" target="_blank" rel="noopener"><svg class="dock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke-linecap="round"/></svg>Book appointment</a><a class="dock-map" href="https://www.google.com/maps/search/?api=1&amp;query=Nail+Gallery+Vilbeler+Str.+27+60313+Frankfurt" target="_blank" rel="noopener" aria-label="Open route in Google Maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4"/></svg></a></div><script>(function(){var d=document.querySelector(".booking-dock");if(!d)return;function sync(){document.body.classList.toggle("has-scrolled",window.scrollY>160);d.setAttribute("aria-hidden",window.scrollY<=160)}window.addEventListener("scroll",sync,{passive:true});sync();})();</script>
 <script>
-/* Google-Karte erst nach Klick laden (DSGVO) */
-document.querySelectorAll('.ks-map').forEach(function(m){
-  var b=m.querySelector('.ks-map-btn'); if(!b) return;
-  b.addEventListener('click',function(){
+/* Google-Karte erst nach Klick oder nach Cookie-Einwilligung laden (DSGVO) */
+(function(){
+  var maps=document.querySelectorAll('.ks-map'); if(!maps.length) return;
+  function load(m){
+    if(m.classList.contains('is-on')) return;
     var f=document.createElement('iframe'); f.src=m.getAttribute('data-src'); f.title='Map: Nail Gallery, Vilbeler Str. 27, Frankfurt';
     f.loading='lazy'; f.referrerPolicy='no-referrer-when-downgrade'; f.setAttribute('allowfullscreen','');
     m.innerHTML=''; m.appendChild(f); m.classList.add('is-on');
-  });
-});
+  }
+  function loadAll(){ maps.forEach(load); }
+  maps.forEach(function(m){ var b=m.querySelector('.ks-map-btn'); if(b) b.addEventListener('click',function(){ load(m); }); });
+  var ok=false; try{ ok=localStorage.getItem('ng_cookie_consent')==='accepted'; }catch(e){}
+  if(ok) loadAll();
+  document.addEventListener('ng:consent-accepted', loadAll);
+})();
 </script>
 <script>
 /* Unsere Arbeiten: Band in der Bildschirmmitte wird hell (wie die aktive Foto-Kachel) */

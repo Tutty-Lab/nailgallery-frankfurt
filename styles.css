@@ -734,3 +734,28 @@ body.promo-open{overflow:hidden;padding-right:var(--promo-sbw,0)}
 .promo-hint{margin:.9rem 0 0;text-align:center;font-family:var(--font-sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cream);opacity:.6}
 @media(max-width:520px){.promo-close{top:-12px;right:-12px;width:38px;height:38px}.promo-hint{letter-spacing:.12em}}
 @media(prefers-reduced-motion:reduce){.promo-modal,.promo-dialog{transition:none}.promo-dialog{transform:none}}
+
+/* ---------------- Ruhigere Bewegung (Dez 2026) ----------------
+   Alle Animationen und Übergänge bewusst leiser: kleinere Zooms, kürzere Zeiten,
+   keine hüpfenden Buttons. "html" vorangestellt, damit es auch die Inline-Styles der Startseite überstimmt. */
+html .btn:hover,html .hero-map:hover,html .ev-arrows button:hover,html .gal-arrows button:hover,html .promo-close:hover{transform:none}
+html .wband img{transition:transform .6s ease,filter .5s ease}
+html .wband:hover img,html .wband.is-lit img{transform:scale(1.02)}
+html .wband-cap{transition:color .4s ease}
+html .ks-media img,html .ks-media--duo img,html .kj-media img,html .nails-tile img,html .hl-grid img,html .post-media img{transition:transform .6s ease}
+html .ks-media:hover img,html .ks-media--duo figure:hover img,html .kj-card:hover .kj-media img,html .nails-tile:hover img,html .hl-grid a:hover img,html .post:hover .post-media img{transform:scale(1.015)}
+html .ks-media--swap .ks-alt{transition:opacity .5s ease,transform .6s ease}
+html .svc-tab img{transform:none;transition:filter .4s ease}
+html .svc-tab[aria-selected=true] img{transform:none}
+html .svc-panel.is-in{animation-duration:.3s}
+html .slide,html .philo-frame img{transition-duration:.7s}
+html .tl-step{transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+html .tl-step.active{transform:none}
+html .lb-img{transform:scale(.99);transition:transform .25s ease}
+html body.lb-open .lb-img{transform:none}
+html .promo-dialog{transform:translateY(8px);transition:transform .35s ease}
+html .promo-modal.open .promo-dialog{transform:none}
+html nav,html nav .brand,html nav .meta,html nav > div.nav-lang--bar{transition-duration:.3s}
+html .reveal{transition:opacity .4s ease}
+html #ng-loader .ngl-inner{animation-duration:.5s}
+@media(prefers-reduced-motion:reduce){html *,html *::before,html *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
