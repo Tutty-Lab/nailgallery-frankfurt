@@ -20,9 +20,11 @@ remote_sizes=$(mktemp)
   curl -s --connect-timeout 15 -u "$CRED" "ftp://$HOST/assets/" | awk '{print $5, "assets/" $NF}'
 } > "$remote_sizes"
 
-files=$(find . -type f \
+# Never publish repo internals, local tooling or the deploy scripts themselves.
+files=$(find . \( -path ./.git -o -path ./.claude -o -path ./node_modules \) -prune -o -type f \
   ! -name Dockerfile ! -name nginx.conf ! -name .dockerignore ! -name .gcloudignore \
-  | sed 's|^\./||' | sort)
+  ! -name deploy.sh ! -name 'prepare-css.ps1' ! -name '.git*' ! -name .DS_Store ! -name '*.md' \
+  -print | sed 's|^\./||' | sort)
 
 total=$(echo "$files" | wc -l)
 n=0; sent=0; skipped=0; failed=0
